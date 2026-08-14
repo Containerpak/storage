@@ -51,4 +51,4 @@ The protocol is versioned independently from cpak and each storage engine. A new
 
 ## License
 
-cpak storage is licensed under GPL-3.0-only.
+cpak storage is licensed under LGPL-2.1-only.
